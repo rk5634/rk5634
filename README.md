@@ -10,7 +10,7 @@ I build intelligent, production-grade systems that transform data into business 
 
 
 # 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=rk5634&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://github-readme-stats.vercel.app/api?username=createwithrajiv&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=createwithrajiv&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=createwithrajiv&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
